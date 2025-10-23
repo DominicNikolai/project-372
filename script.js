@@ -1,4 +1,3 @@
-"use strict";
 
 const NBMIN = 10;
 const NBMAX = 20;
