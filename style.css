@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, Helvetica, "Liberation Sans", FreeSans, sans-serif;
+  background-color: #000;
+  margin: 0px;
+  padding: 0px;
+  border-width: 0px;
+  overflow: hidden;
+}
+
+canvas {
+  top: 0px;
+  left: 0px;
+}
+
+button#start {
+  position: absolute;
+  display: block;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+}
+
+div.explic {
+  background-color: #ffffffe8;
+  z-index: 9;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0px;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+div.explic .center {
+  text-align: center;
+}
+
+div.explic button.next,
+div.explic button.end {
+  margin-left: 5px;
+  margin-right: 5px;
+}
