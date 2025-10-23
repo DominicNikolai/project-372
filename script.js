@@ -1,9 +1,8 @@
 const NBMIN = 10;
 const NBMAX = 20;
 
-let triWidth, triHeight; // length of triangle side and altitude
+let triWidth, triHeight;
 let maxWidth;
-
 let canv, ctx; // canvas and context
 let ctxAnim; //  context for animation canvas
 
